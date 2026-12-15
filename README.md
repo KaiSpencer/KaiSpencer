@@ -1,9 +1,11 @@
-## Hi, I'm Kai Spencer.
+## Hi, I’m Kai.
 
-I'm a Senior Product Engineer currently working at [Volume](https://github.com/getvolume).
+I’m a Senior Product Engineer at [Volume](https://github.com/getvolume), building products that power real-time payments and global money movement.
 
-Outside work, my main project is [**Durablehooks**](https://github.com/durablehooks/durablehooks). A Webhook platform build with DX in mind, it handles receiving, sending, retries, idempotency, signature verification and sending rules; built on battle tested infrastructure you can rely on.
+### Selected projects
 
-[![Durablehooks — The reliable webhook platform for developers.](./assets/durablehooks.svg)](https://durablehooks.com)
+- **[stubd](https://github.com/stubd/stubd)** — A CLI for developers and coding agents to mock HTTP APIs, simulate failures and verify requests locally.
+- **[Durablehooks](https://github.com/durablehooks/durablehooks)** — A webhook platform that handles delivery, retries and signature verification for both incoming and outgoing events.
+- **[effect-idempotency](https://github.com/KaiSpencer/effect-idempotency)** — Middleware for Effect HTTP APIs that lets clients retry requests without running the same operation twice.
 
-I'm also working on [**effect-idempotency**](https://github.com/KaiSpencer/effect-idempotency), which adds idempotency keys to [Effect](https://effect.website) HTTP APIs.
+[LinkedIn](https://www.linkedin.com/in/kai--spencer)
